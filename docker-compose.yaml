@@ -1,0 +1,11 @@
+services:
+  lathe:
+    build: .
+    container_name: lathe
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=${time_zone}
+    ports:
+      - 4243:4243
+    restart: unless-stopped
